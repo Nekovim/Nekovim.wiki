@@ -2,13 +2,16 @@
 ## `core.lsp`
 This module deals with lsp, code completion, and Nekovim`s configs for linting and formatting.
 
-## `core.debugging`
+## `core.languages`
+Additional functionality for specific languages supported by Nekovim.
+
+## `core.debug`
 This module deals with debugging features of Nekovim: DAP, DAPUI, and configs for common languages.
 
 ## `core.flow`
 This module deals with project management, moving within a project (telescope, neotree, etc) and sessions.
 
-## `core.readability`
+## `core.legible`
 This modules deals with making your code more readable. This is treesitter, indentlines, and indentation rules.
 
 ## `core.git`
