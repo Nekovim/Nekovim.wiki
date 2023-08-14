@@ -21,7 +21,7 @@ This module deals with Nekovim`s interaction with git.
 ## `looks.themes`
 This module deals with Nekovim's theming and code highlighting.
 
-## `looks.fluff`
+## `looks.ui`
 This module deals with useful but otherwise superfluous elements and UI in Nekovim.
 
 # `writing`
